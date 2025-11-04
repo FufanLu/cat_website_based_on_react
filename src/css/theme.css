@@ -1,0 +1,91 @@
+.light-theme {
+    background-color: #f7f9f9;
+    color: #333;
+  }
+  
+  .dark-theme {
+    background-color: #333;
+    color: #f7f9f9;
+  }
+  
+  
+  .theme-toggle {
+    display: flex;
+    align-items: center;
+    
+    gap: 8px;
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    background: none;
+        
+    font-size: 1rem;
+    
+    color: #333;
+  }
+  
+  .theme-toggle:hover, .theme-toggle:focus {
+    background-color: rgba(128, 128, 128, 0.1);
+  }
+  
+  .theme-toggle .icon {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+  
+  .dark-theme .theme-toggle {
+    color: #f7f9f9;
+  }
+  
+  .dark-theme .theme-toggle:hover, .dark-theme .theme-toggle:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .dark-theme .btn {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .dark-theme .card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .dark-theme input::placeholder,
+  .dark-theme textarea::placeholder {
+    color: #aaaaaa;
+  }
+  
+  .light-theme input,
+  .light-theme textarea,
+  .light-theme select {
+    border-color: #dddddd;
+    
+    background-color: #ffffff;
+    color: #333333;
+  }
+  
+  .dark-theme input,
+  .dark-theme textarea,
+  .dark-theme select {
+    border-color: #666666;
+    
+    background-color: #555555;
+    color: #f7f9f9;
+  }
+  
+  .light-theme .theme-label {
+    color: #333;
+  }
+  
+  .dark-theme .theme-label {
+    color: #f7f9f9;
+  }
+  
+  @media (prefers-reduced-motion: no-preference) {
+    body {
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    
+    .theme-toggle {
+      transition: background-color 0.3s ease;
+    }
+  }

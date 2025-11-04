@@ -1,0 +1,191 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    box-sizing: border-box;
+    
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    
+    width: 90%;
+    max-width: 500px;
+    margin: 0;
+    padding: 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    
+    transform: translate(-50%, -50%);
+    
+    background-color: #ffffff;
+    color: #333333;
+  }
+  
+  .modal-content {
+    padding: 30px;
+  }
+  
+  .close-modal {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    
+    font-size: 1.5rem;
+    
+    color: #333333;
+  }
+  
+  .close-modal:hover, .close-modal:focus {
+    background-color: rgba(0, 0, 0, 0.1);
+    
+    color: #f28482;
+  }
+  
+  .modal h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    
+    color: #5b8e7d;
+  }
+  
+  .success-message {
+    padding: 15px 0;
+    
+    text-align: center;
+  }
+  
+  .success-message p {
+    margin-bottom: 15px;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    
+    margin-top: 20px;
+  }
+  
+  .submit-btn {
+    display: inline-block;
+    
+    padding: 8px 20px;
+    border-radius: 4px;
+        
+    font-size: 1rem;
+    text-align: center;
+    
+    background-color: #5b8e7d;
+    color: white;
+  }
+  
+  .submit-btn:hover, .submit-btn:focus {
+    text-decoration: none;
+    
+    background-color: #4a7c6d;
+    color: white;
+  }
+  
+  .cancel-btn {
+    display: inline-block;
+    
+    padding: 8px 20px;
+    border-radius: 4px;
+        
+    font-size: 1rem;
+    text-align: center;
+    
+    background-color: #f28482;
+    color: white;
+  }
+  
+  .cancel-btn:hover, .cancel-btn:focus {
+    text-decoration: none;
+    
+    background-color: #e07573;
+    color: white;
+  }
+  
+  .dark-theme .modal {
+    background-color: #444444;
+    color: #f7f9f9;
+  }
+  
+  .dark-theme .close-modal {
+    color: #f7f9f9;
+  }
+  
+  .dark-theme .close-modal:hover, .dark-theme .close-modal:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  @media screen and (max-width: 576px) {
+    .modal {
+      width: 95%;
+    }
+  
+    .modal-content {
+      padding: 20px;
+    }
+  
+    .form-actions {
+      flex-direction: column;
+    }
+  
+    .form-actions button {
+      width: 100%;
+    }
+  }
+  
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  
+    @keyframes slideIn {
+      from { transform: translate(-50%, -60%); opacity: 0; }
+      to { transform: translate(-50%, -50%); opacity: 1; }
+    }
+  
+    .modal-overlay {
+      animation: fadeIn 0.3s ease;
+    }
+  
+    .modal {
+      transition: background-color 0.3s ease, color 0.3s ease;
+      animation: slideIn 0.3s ease;
+    }
+  
+    .close-modal {
+      transition: color 0.3s ease;
+    }
+  
+    .submit-btn {
+      transition: background-color 0.3s ease;
+    }
+  
+    .cancel-btn {
+      transition: background-color 0.3s ease;
+    }
+  }

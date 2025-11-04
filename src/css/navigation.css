@@ -1,0 +1,265 @@
+.main-nav {
+    display: none;
+  }
+  
+  .nav-list {
+    display: flex;
+    
+    margin: 0;
+    padding: 0;
+    gap: 15px;
+    
+    list-style: none;
+  }
+  
+  .nav-item {
+    position: relative;
+  }
+  
+  .nav-link {
+    display: flex;
+    align-items: center;
+    
+    padding: 8px;
+    border: none;
+    background: none;
+        
+    font-size: 1rem;
+    text-decoration: none;
+    
+    color: #333333;
+  }
+  
+  .nav-link:hover, .nav-link:focus {
+    color: #5b8e7d;
+  }
+  
+  .nav-item.active .nav-link {
+    font-weight: bold;
+    
+    color: #5b8e7d;
+  }
+  
+  .dropdown-container {
+    position: relative;
+  }
+  
+  .dropdown-toggle {
+    display: flex;
+    align-items: center;
+  }
+  
+  .dropdown-icon {
+    margin-left: 4px;
+    
+    font-size: 0.7em;
+  }
+  
+  .dropdown-toggle.active .dropdown-icon {
+    transform: rotate(180deg);
+  }
+  
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+    
+    min-width: 180px;
+    padding: 8px 0;
+    margin: 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+    list-style: none;
+    
+    background-color: #ffffff;
+  }
+  
+  .dropdown-item {
+    display: block;
+    
+    width: 100%;
+    padding: 8px 15px;
+    border: none;
+    background: none;
+        
+    text-align: left;
+    text-decoration: none;
+    
+    color: #333333;
+  }
+  
+  .dropdown-item:hover, .dropdown-item:focus {
+    background-color: #5b8e7d;
+    color: white;
+  }
+  
+  .hamburger-menu {
+    display: block;
+  }
+  
+  .hamburger-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    width: 30px;
+    height: 20px;
+    padding: 0;
+    border: none;
+    background: none;
+    
+}
+  
+  .hamburger-line {
+    width: 100%;
+    height: 2px;
+    
+    background-color: #333333;
+  }
+  
+  .hamburger-button.open .hamburger-line:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+  
+  .hamburger-button.open .hamburger-line:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .hamburger-button.open .hamburger-line:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+  
+  .mobile-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    background-color: #ffffff;
+  }
+  
+  .mobile-nav-list {
+    margin: 0;
+    padding: 15px;
+    
+    list-style: none;
+  }
+  
+  .mobile-nav-list li {
+    margin-bottom: 8px;
+  }
+  
+  .mobile-nav-link {
+    display: block;
+    
+    width: 100%;
+    padding: 8px 15px;
+    border: none;
+    background: none;
+        
+    font-size: 1rem;
+    text-align: left;
+    
+    color: #333333;
+  }
+  
+  .mobile-nav-link:hover, .mobile-nav-link:focus {
+    color: #5b8e7d;
+  }
+  
+  .mobile-nav-list li.active .mobile-nav-link {
+    font-weight: bold;
+    
+    color: #5b8e7d;
+  }
+  
+  .mobile-dropdown {
+    margin-left: 8px;
+  }
+  
+  .mobile-dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    width: 100%;
+  }
+  
+  .mobile-dropdown-icon {
+    font-size: 0.7em;
+  }
+  
+  .mobile-dropdown-menu {
+    margin: 0;
+    padding: 0 0 0 20px;
+    
+    list-style: none;
+  }
+  
+  .mobile-dropdown-item {
+    display: block;
+    
+    width: 100%;
+    padding: 8px 15px;
+    border: none;
+    background: none;
+        
+    font-size: 0.875rem;
+    text-align: left;
+    
+    color: #333333;
+  }
+  
+  .mobile-dropdown-item:hover, .mobile-dropdown-item:focus {
+    color: #5b8e7d;
+  }
+  
+  .dark-theme .nav-link,
+  .dark-theme .mobile-nav-link,
+  .dark-theme .mobile-dropdown-item {
+    color: #f7f9f9;
+  }
+  
+  .dark-theme .hamburger-line {
+    background-color: #f7f9f9;
+  }
+  
+  .dark-theme .dropdown-menu,
+  .dark-theme .mobile-menu {
+    background-color: #444444;
+  }
+  
+  .dark-theme .dropdown-item {
+    color: #f7f9f9;
+  }
+  
+  @media (prefers-reduced-motion: no-preference) {
+    .nav-link {
+      transition: color 0.3s ease;
+    }
+    
+    .dropdown-icon {
+      transition: transform 0.3s ease;
+    }
+    
+    .dropdown-item {
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    
+    .hamburger-line {
+      transition: all 0.3s ease;
+    }
+    
+    .mobile-nav-link {
+      transition: color 0.3s ease;
+    }
+    
+    .mobile-dropdown-item {
+      transition: color 0.3s ease;
+    }
+  }
